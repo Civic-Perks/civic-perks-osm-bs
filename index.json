@@ -4,36 +4,56 @@
   "iso": "BS",
   "name": "Bahamas"
  },
- "at": "2026-12-05T08:51:34Z",
+ "at": "2026-12-22T09:33:36Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 3611,
+ "count": 17458,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 3611,
-   "bytes": 284680
+   "count": 13740,
+   "bytes": 899724,
+   "south": 20.8333,
+   "north": 26.5309
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 3718,
+   "bytes": 234168,
+   "south": 26.5308,
+   "north": 27.2598
   }
  ],
- "bytes": 284680,
+ "bytes": 1133892,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 287,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 287,
-    "bytes": 20879
+    "bytes": 20884,
+    "south": 20.949,
+    "north": 27.2195
    }
   ],
-  "bytes": 20879,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 20884
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T09:33:36Z",
+  "count": 223,
+  "routes": 46,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-bs",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 530
+ "cells": 1877
 }

@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "BS",
+  "name": "Bahamas"
+ },
+ "at": "2026-12-22T09:33:36Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 223,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 223,
+   "bytes": 17276,
+   "south": 20.9401,
+   "north": 26.9114
+  }
+ ],
+ "bytes": 17276,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 46,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 46,
+    "bytes": 3420
+   }
+  ],
+  "bytes": 3420,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

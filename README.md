@@ -4,8 +4,9 @@ The named places and the cities of **Bahamas** (BS), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 3,611 places in 1 part(s) of this repository
+- 17,458 places in 2 part(s) of this repository
 - 287 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 223 transport stops and 46 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -26,7 +27,7 @@ The cities and towns this repository names — **2 cities**, **21 towns** and 26
 | Bimini Bay | town | 25.7481 | -79.2827 |
 | Cherokee | town | 26.2821 | -77.0537 |
 | Clarence Town | town | 23.0917 | -74.9606 |
-| Current Village | town | 25.4115 | -76.7808 |
+| Current Village | town | 25.4099 | -76.7834 |
 | Eight Mile Rock | town | 26.5409 | -78.8063 |
 | Freetown | town | 26.6117 | -78.3573 |
 | Governor's Harbour | town | 25.1935 | -76.2453 |
@@ -34,7 +35,7 @@ The cities and towns this repository names — **2 cities**, **21 towns** and 26
 | Hope Town | town | 26.5407 | -76.9594 |
 | Marsh Harbour | town | 26.5383 | -77.0610 |
 | Matthew Town | town | 20.9504 | -73.6727 |
-| Matthew Town | town | 20.9526 | -73.6775 |
+| Matthew Town | town | 20.9514 | -73.6741 |
 | Nicholl's Town | town | 25.1426 | -78.0057 |
 | Porgy Bay | town | 25.7403 | -79.2890 |
 | Scrub Hill Settlement | town | 23.0987 | -74.9664 |
